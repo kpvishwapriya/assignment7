@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimpleCalculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Smart operation- <span>with simplecalculation</span></h2>
+        <input type="text" id="txt" placeholder="0">
+        <div class="line">
+            <button type="button" onclick="Clear()">AC</button>
+            <button type="button" onclick="del()">DEL</button>
+            <button type="button" onclick="sqrt()">√</button>
+            <button type="button" onclick="cbrt()">∛</button>
+        </div>
+        <div class="line">
+            <button onclick="pow('2')">x2</button>
+            <button onclick="pow('3')">x3</button>
+            <button onclick="display('(')">(</button>
+            <button onclick="display(')')">)</button>
+        </div>
+        <div class="line">
+            <button onclick="display('7')">7</button>
+            <button onclick="display('8')">8</button>
+            <button onclick="display('9')">9</button>
+            <button onclick="display('%')">%</button>
+        </div>
+        <div class="line">
+            <button onclick="display('4')">4</button>
+            <button onclick="display('5')">5</button>
+            <button onclick="display('6')">6</button>
+            <button onclick="log()">log</button>
+        </div>
+        <div class="line">
+            <button onclick="display('1')">1</button>
+            <button onclick="display('2')">2</button>
+            <button onclick="display('3')">3</button>
+            <button onclick="sin()">sin</button>
+        </div>
+        <div class="line">
+            <button onclick="display('0')">0</button>
+            <button style="font-weight: bold;"      onclick="display('.')">.</button>
+            <button onclick="cos()">cos</button>
+            <button onclick="display('+')">+</button>
+        </div>
+        <div class="line">
+            <button onclick="display('-')">−</button>
+            <button onclick="display('*')">✽</button>
+            <button onclick="display('/')">/</button>
+            <button onclick="result()" style="background-color:#E7B1A5;" id="equal">=</button>
+            
+        </div>
+        
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
